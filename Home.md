@@ -1,1 +1,1 @@
-Please check https://github.com/EXXETA/correomqtt/wiki for documentation.
+Please check https://github.com/EXXETA/correomqtt/wiki for documentation and https://github.com/EXXETA/correomqtt/discussions for discussion.
